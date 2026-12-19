@@ -67,24 +67,6 @@ Add this vars to settings.py
     BOOKING_SUCCESS_REDIRECT_URL = "Success redirect url"
     BOOKING_DISABLE_URL = "Redirect to this url if create booking is disable"
 
-The App
-=======
-
-- booking page
-
-  ![booking page](https://github.com/foad-heidari/dj-booking/blob/main/docs/img/1.png?raw=true)
-
-- Admin Page
-
-  ![booking page](https://github.com/foad-heidari/dj-booking/blob/main/docs/img/2.png?raw=true)
-  
-
-Getting Involved
-================
-Open Source projects can always use more help. Fixing a problem, documenting a feature, adding
-translation in your language. If you have some time to spare and like to help us, here are the places to do so:
-
-- GitHub: https://github.com/foad-heidari/dj-booking
 
 Documentation
 =============
@@ -94,9 +76,3 @@ You can view the documentation online at:
 - https://pypi.org/project/dj-booking
 
 Or you can look at the docs/ directory in the repository.
-
-Support
-=======
-
-Django Booking is free and always will be. It is developed and maintained by developers in an Open Source manner.
-Any support is welcome. You could help by writing documentation, pull-requests, report issues and/or translations.
